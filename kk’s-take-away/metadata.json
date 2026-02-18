@@ -1,0 +1,7 @@
+{
+  "name": "KK’s Take Away",
+  "description": "A modern, bold, and attractive takeaway restaurant website featuring fast service, online menu, and seamless ordering UI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
